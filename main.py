@@ -10,7 +10,7 @@ import os
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# Invalidation is a close below $46,000, not an intraday wick.
+# Invalidation: a daily close below $46,000, not an intraday wick.
 CALL = (
     "Tomorrow BTC pushes to $50,000: the FOMC delivers its expected 25bp cut "
     "and Powell stays dovish, extending the rebound from Saturday's $40,800 low "
